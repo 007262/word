@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>单词页面</title>
+</head>
+<body>
+    <p>leaves</p >
+    <p>heroes</p >
+    <p>women</p >
+    <p>teeth</p >
+    <p>foot</p >
+    <p>feet</p >
+    <p>mice</p >
+    <p>couple</p >
+    <p>small</p >
+    <p>narrow</p >
+    <p>has</p >
+    <p>started</p >
+    <p>activity</p >
+    <p>waste</p >
+    <p>wasting</p >
+    <p>information</p >
+    <p>advice</p >
+    <p>bread</p >
+    <p>education</p >
+    <p>equipment</p >
+    <p>experience</p >
+    <p>honesty</p >
+    <p>humor</p >
+    <p>knowledge</p >
+    <p>pollution</p >
+    <p>progress</p >
+    <p>service</p >
+    <p>traffic</p >
+    <p>wealth</p >
+    <p>weather</p >
+    <p>kind</p >
+    <p>sand</p >
+    <p>sands</p >
+    <p>wood</p >
+</body>
+</html>
